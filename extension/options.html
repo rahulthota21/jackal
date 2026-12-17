@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Save to Second Brain · Options</title>
+    <link rel="stylesheet" href="ui.css" />
+    <style>
+      main {
+        max-width: 560px;
+        margin: 0 auto;
+        padding: 32px 16px;
+      }
+      h1 {
+        font-size: 22px;
+      }
+      ol {
+        margin: 0;
+        padding-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stack">
+      <h1>Save to Second Brain</h1>
+      <p class="muted">Pages you save go straight into your Second Brain tab and are stored in that browser. There is no server and no account.</p>
+      <form id="form" class="card stack">
+        <label class="stack" for="app-url">
+          <strong>Your app's address</strong>
+          <span class="muted">Open your Second Brain, go to Settings → Browser extension, and copy the address shown there.</span>
+        </label>
+        <input id="app-url" type="url" required placeholder="https://your-second-brain.example" autocomplete="off" spellcheck="false" />
+        <div>
+          <button type="submit">Save</button>
+        </div>
+        <p id="status" class="muted" role="status"></p>
+      </form>
+      <div class="card stack">
+        <strong>How to use it</strong>
+        <ol class="muted">
+          <li>Click the toolbar button on any page, then “Save this page” or “Save selected text”.</li>
+          <li>Or right-click a page (or a selection) and choose “Save … to Second Brain”.</li>
+          <li>If Second Brain isn't open, the extension opens it in a new tab so the page can be stored.</li>
+        </ol>
+      </div>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

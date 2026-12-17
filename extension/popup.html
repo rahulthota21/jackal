@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Save to Second Brain</title>
+    <link rel="stylesheet" href="ui.css" />
+    <style>
+      body {
+        width: 300px;
+        padding: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stack">
+      <h1>Save to Second Brain</h1>
+      <div id="setup" class="stack" hidden>
+        <p class="muted">Tell the extension where your Second Brain lives. It takes a few seconds.</p>
+        <button id="open-options" type="button">Set the address</button>
+      </div>
+      <div id="actions" class="stack" hidden>
+        <button id="save-page" type="button">Save this page</button>
+        <button id="save-selection" type="button" class="ghost">Save selected text</button>
+        <p id="hint" class="muted"></p>
+      </div>
+      <p id="working" class="muted" role="status" hidden>Reading the page…</p>
+      <div id="done" class="done" role="status" hidden>
+        <svg viewBox="0 0 56 56" aria-hidden="true">
+          <circle class="ripple" cx="28" cy="28" r="24" />
+          <circle class="disc" cx="28" cy="28" r="24" />
+          <path class="tick" d="M18 29 L25 36 L38 21" />
+        </svg>
+        <p><strong>Saved</strong></p>
+        <p id="done-detail" class="muted"></p>
+      </div>
+      <div id="failed" class="stack" role="alert" hidden>
+        <p id="failed-text"></p>
+        <button id="retry" type="button" class="ghost">Back</button>
+      </div>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
